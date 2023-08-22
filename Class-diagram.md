@@ -1,1 +1,1 @@
-![classdiagram](https://github.com/santiagomd11/LOS_JAVENGERS/assets/48395420/ae49d80e-2b37-4be2-873a-2d9ace8563b9)
+![image](https://github.com/santiagomd11/LOS_JAVENGERS/assets/76823894/07abdfb6-6dca-4545-8985-403293447a2d)
